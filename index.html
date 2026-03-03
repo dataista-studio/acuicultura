@@ -1,0 +1,36 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+     <meta charset="UTF-8">
+     <title>Gráfico de lineas</title>
+     <style>
+        /* body {
+            background-color: #222;
+        } */
+        /* svg {
+            border: 0.1px solid lightgray;
+        } */
+     </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+
+    <div class="flex flex-row">
+      <div class="inline">
+        <svg id="rios-lagos"></svg>
+      </div>
+      <div class="inline">
+        <svg id="aysen"></svg>
+      </div>
+    </div>
+    <div>
+      <div id="play" class="w-40 uppercase border px-4 py-2 text-center cursor-pointer inline">play</div>
+      <div id="date" class="inline"></div>
+    </div>
+
+    <script src="https://unpkg.com/topojson@3"></script>
+    <script src="saveSvgAsPng.js"></script>
+    <script src="d3.v7.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
